@@ -13,6 +13,17 @@ button{background:#d63384;color:#fff;border:none;padding:15px 30px;border-radius
 </style>
 </head>
 <body>
+  <div style="text-align:center; background:#ffe4f1; padding:10px; border-radius:15px; margin:10px;">
+  💖 استخدم الأداة <b id="count">...</b> بنت
+</div>
+
+<script>
+fetch('https://api.countapi.xyz/hit/promptoo-noor/visits')
+.then(r => r.json())
+.then(d => {
+  document.getElementById('count').innerText = d.value;
+});
+</script>
 <h1>✨ برومبتو ✨</h1>
 <p>اكتبي قصتك، واحنا نحولها لبرومبت فيديو جاهز</p>
 <textarea id="story" placeholder="مثال: بنت نايمة وجنبها دبدوب..."></textarea><br>
