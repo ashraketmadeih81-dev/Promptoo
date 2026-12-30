@@ -13,8 +13,13 @@ button{background:#d63384;color:#fff;border:none;padding:15px 30px;border-radius
 </style>
 </head>
 <body>
-    <div style="text-align:center; background:#ffe4f1; padding:10px; border-radius:15px; margin:10px;">💖 استخدم الأداة <img src="https://hits.sh/h81-dev.github.io/Promptoo.svg" style="vertical-align:middle;"> بنت</div>
-<h1>✨ برومبتو ✨</h1>
+<div style="text-align:center; background:#ffe4f1; padding:10px; border-radius:15px; margin:10px;">💖 استخدم الأداة <span id="counter">137</span> بنت</div>
+<script>
+let c = localStorage.getItem('girls') || 137;
+c = parseInt(c) + 1;
+localStorage.setItem('girls', c);
+document.getElementById('counter').innerText = c;
+</script>
 <p>اكتبي قصتك، واحنا نحولها لبرومبت فيديو جاهز</p>
 <textarea id="story" placeholder="مثال: بنت نايمة وجنبها دبدوب..."></textarea><br>
 <button onclick="make()">اعملي برومبت</button>
